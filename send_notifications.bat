@@ -1,0 +1,2 @@
+@echo off
+php "C:\Users\macrhon\Desktop\revise system\Sports Equipment Inventory Management System\spark" send:return_notifications >> "C:\Users\macrhon\Desktop\revise system\Sports Equipment Inventory Management System\logs\notifications.log" 2>&1
